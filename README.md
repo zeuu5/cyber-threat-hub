@@ -1,13 +1,13 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-11-28 19:50:55.591286+00:00 UTC
+Last Updated: 2026-11-29 06:56:08.722666+00:00 UTC
 
 ## Latest CVEs
 
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
+- **Unknown CVE** : The ToASCII and ToUnicode functions incorrectly accept Punycode-encoded labels that decode to an ASCII-only label. For…
+- **Unknown CVE** : When a server is configured to support unencrypted HTTP/2, it reads a few bytes from each new connection to see if they…
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
