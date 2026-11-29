@@ -9,11 +9,11 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "The ToASCII and ToUnicode functions incorrectly accept Punycode-encoded labels that decode to an ASCII-only label. For\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "When a server is configured to support unencrypted HTTP/2, it reads a few bytes from each new connection to see if they\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
