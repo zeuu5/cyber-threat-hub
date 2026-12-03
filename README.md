@@ -1,6 +1,6 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-02 01:55:01.123057+00:00 UTC
+Last Updated: 2026-12-03 06:50:59.020475+00:00 UTC
 
 ## Latest CVEs
 
@@ -17,11 +17,11 @@ Last Updated: 2026-12-02 01:55:01.123057+00:00 UTC
 
 ## Latest Cybersecurity News
 
-- [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
-- [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
-- [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
-- [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
-- [3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
+- [Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
+- [Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+- [HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
+- [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+- [Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html)
 
 ---
 
