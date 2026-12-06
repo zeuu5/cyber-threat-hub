@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "Malicious code in @zakir300408/wechat-companion (npm)"
+        "summary": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Capstone is a disassembly framework. In 6.0.0-Alpha9 and earlier, Capstone's arch/SH/SHDisassembler.c sh_disassemble()\u2026"
+        "summary": "js-yaml is a JavaScript YAML parser and dumper. Prior to 4.2.0 and 3.15.0, a crafted YAML document can trigger\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Werkzeug is a comprehensive WSGI web application library. Prior to 3.1.9, the safe_join function used by\u2026"
+        "summary": "Authlib (v1.8.0 and below) contains a signature verification bypass vulnerability. The\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "A buffer overflow exists in the Brotli library versions prior to 1.0.8 where an attacker controlling the input length\u2026"
+        "summary": "Authlib is a Python library which builds OAuth and OpenID Connect servers. Prior to 1.9.1, Authlib's\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Go JOSE provides an implementation of the Javascript Object Signing and Encryption set of standards in Go, including\u2026"
+        "summary": "## Summary"
     },
     {
         "id": "Unknown CVE",
-        "summary": "GNU Libc current is affected by: Mitigation bypass. The impact is: Attacker may guess the heap addresses of\u2026"
+        "summary": "fast-uri serializes the port component of a URI without validating it. When recomposing the authority, the userinfo and\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "GNU Libc current is affected by: Mitigation bypass. The impact is: Attacker may bypass stack guard protection. The\u2026"
+        "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "In the GNU C Library (aka glibc or libc6) through 2.29, check_dst_limits_calc_pos_1 in posix/regexec.c has Uncontrolled\u2026"
+        "summary": "sqlparse is a non-validating SQL parser module for Python. Prior to 0.6.0, sqlparse.format(sql, reindent=True) and\u2026"
     }
 ]
