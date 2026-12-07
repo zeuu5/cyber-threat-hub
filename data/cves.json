@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "js-yaml is a JavaScript YAML parser and dumper. Prior to 4.2.0 and 3.15.0, a crafted YAML document can trigger\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Authlib (v1.8.0 and below) contains a signature verification bypass vulnerability. The\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Authlib is a Python library which builds OAuth and OpenID Connect servers. Prior to 1.9.1, Authlib's\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "## Summary"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "fast-uri serializes the port component of a URI without validating it. When recomposing the authority, the userinfo and\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "sqlparse is a non-validating SQL parser module for Python. Prior to 0.6.0, sqlparse.format(sql, reindent=True) and\u2026"
+        "summary": "No summary available"
     }
 ]
