@@ -1,27 +1,27 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-07 07:36:53.796977+00:00 UTC
+Last Updated: 2026-12-08 01:44:41.939342+00:00 UTC
 
 ## Latest CVEs
 
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
+- **Unknown CVE** : Due to a doxxing and harassment incident, the bincode team has taken the decision to cease development permanently.
+- **Unknown CVE** : ### Summary
+- **Unknown CVE** : Addressable is an alternative implementation to the URI implementation that is part of Ruby's standard library. From…
+- **Unknown CVE** : Addressable is an alternative implementation to the URI implementation that is part of Ruby's standard library. From…
+- **Unknown CVE** : Addressable is an alternative implementation to the URI implementation that is part of Ruby's standard library. From…
+- **Unknown CVE** : Addressable is an alternative implementation to the URI implementation that is part of Ruby's standard library. From…
+- **Unknown CVE** : Devise is an authentication solution for Rails based on Warden. In versions 5.0.3 and below, when the Timeoutable…
+- **Unknown CVE** : Addressable is an alternative implementation to the URI implementation that is part of Ruby's standard library. From…
 
 ## Latest Cybersecurity News
 
-- [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
-- [Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
-- [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
-- [FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
-- [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+- [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
+- [⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
+- [The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
+- [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+- [Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware](https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html)
 
 ---
 
