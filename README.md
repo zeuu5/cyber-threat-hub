@@ -1,6 +1,6 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-13 12:58:15.514922+00:00 UTC
+Last Updated: 2026-12-14 07:37:05.281681+00:00 UTC
 
 ## Latest CVEs
 
