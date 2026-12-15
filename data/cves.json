@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "GNU Libc current is affected by: Mitigation bypass. The impact is: Attacker may guess the heap addresses of\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "GNU Libc current is affected by: Mitigation bypass. The impact is: Attacker may bypass stack guard protection. The\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "GNU Libc current is affected by: Mitigation bypass. The impact is: Attacker may bypass ASLR using cache of thread stack\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "i18next is an internationalization framework for JavaScript. Prior to version 26.3.4, `deepExtend` in `src/utils.js`\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "GNU Libc current is affected by: Re-mapping current loaded library with malicious ELF file. The impact is: In worst\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "React Router is a router for React. From 6.4.0 until 7.18.3 and 8.3.1, react Router loader responses and action\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "React Router is a router for React. Versions 6.0.0 through 7.17.0 are vulnerable to Open Redirtect through use of\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "React Router is a router for React. From 6.0.0 until 7.18.3 and 8.3.1, react Router's regular-expression-based route\u2026"
     }
 ]
