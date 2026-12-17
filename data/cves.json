@@ -9,23 +9,23 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "The wsflate package decompresses permessage-deflate WebSocket payloads without a configurable limit on the inflated\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Memory allocation with excessive size value, Allocation of resources without limits or throttling vulnerability in\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Use of uninitialized resource, Return of wrong status code vulnerability in Apache Thrift C++ WebSocket server."
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Improper validation of specified quantity in input, Allocation of resources without limits or throttling, Excessive\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "NULL Pointer Dereference, Use of Uninitialized Variable vulnerability in Apache Thrift c_glib bindings."
     },
     {
         "id": "Unknown CVE",

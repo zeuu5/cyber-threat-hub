@@ -1,16 +1,16 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-16 23:55:03.927642+00:00 UTC
+Last Updated: 2026-12-17 05:29:41.683612+00:00 UTC
 
 ## Latest CVEs
 
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
+- **Unknown CVE** : The wsflate package decompresses permessage-deflate WebSocket payloads without a configurable limit on the inflated…
+- **Unknown CVE** : Memory allocation with excessive size value, Allocation of resources without limits or throttling vulnerability in…
+- **Unknown CVE** : Use of uninitialized resource, Return of wrong status code vulnerability in Apache Thrift C++ WebSocket server.
+- **Unknown CVE** : Improper validation of specified quantity in input, Allocation of resources without limits or throttling, Excessive…
+- **Unknown CVE** : NULL Pointer Dereference, Use of Uninitialized Variable vulnerability in Apache Thrift c_glib bindings.
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
