@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "The wsflate package decompresses permessage-deflate WebSocket payloads without a configurable limit on the inflated\u2026"
+        "summary": "When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Memory allocation with excessive size value, Allocation of resources without limits or throttling vulnerability in\u2026"
+        "summary": "Netpbm before 10.86.51, 11.x before 11.02.29, and 11.03 before 11.15.07 contains a heap-based buffer overflow in\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Use of uninitialized resource, Return of wrong status code vulnerability in Apache Thrift C++ WebSocket server."
+        "summary": "Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains a stack-based buffer overflow in the\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Improper validation of specified quantity in input, Allocation of resources without limits or throttling, Excessive\u2026"
+        "summary": "Netpbm before 10.86.51, 11.02.30, and 11.15.08 contains an integer overflow vulnerability in winicontopam that allows\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "NULL Pointer Dereference, Use of Uninitialized Variable vulnerability in Apache Thrift c_glib bindings."
+        "summary": "Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains an out-of-bounds read vulnerability in\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains a heap buffer overflow in xpmtoppm\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains a stack-based buffer overflow in\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Netpbm before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contains an integer overflow in jbigtopnm that\u2026"
     }
 ]
