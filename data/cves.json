@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "A vulnerability in the in-band key negotiation exists in the AWS S3 Crypto SDK for GoLang versions prior to V2. An\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "A padding oracle vulnerability exists in the AWS S3 Crypto SDK for GoLang versions prior to V2. The SDK allows users to\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Multiple security vulnerabilities have been identified and addressed in grpc-go affecting the xDS RBAC authorization\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "When a JavaScript template literal contains consecutive expressions, the context tracking state was not properly reset\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Multiple ECH outer extension references are not permitted under RFC 9849; previously, a client could send a\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Parsing a multipart form can bypass memory limits and read an arbitrarily long line into memory when the remaining\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "When an HTTP server handler sends a 2xx response to an HTTP/1 CONNECT request and returns without hijacking the\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "gRPC-Go is the Go language implementation of gRPC. Prior to 1.82.2 and 1.83.2, servers created with xds.NewGRPCServer()\u2026"
+        "summary": "No summary available"
     }
 ]
