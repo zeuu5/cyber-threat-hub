@@ -1,6 +1,6 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-19 21:05:48.962405+00:00 UTC
+Last Updated: 2026-12-20 04:37:22.950532+00:00 UTC
 
 ## Latest CVEs
 
@@ -8,12 +8,12 @@ Last Updated: 2026-12-19 21:05:48.962405+00:00 UTC
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : The Model Context Protocol Python SDK is the official Python SDK for Model Context Protocol servers and clients. From…
-- **Unknown CVE** : HTTP/2 servers could end up crashing due to inadvertently modifying its HPACK encoder concurrently. This happens…
-- **Unknown CVE** : Authlib is a Python library which builds OAuth and OpenID Connect servers. Prior to 1.9.1, Authlib's…
-- **Unknown CVE** : GNU Libc current is affected by: Re-mapping current loaded library with malicious ELF file. The impact is: In worst…
-- **Unknown CVE** : In the GNU C Library (aka glibc or libc6) through 2.29, check_dst_limits_calc_pos_1 in posix/regexec.c has Uncontrolled…
-- **Unknown CVE** : GNU Libc current is affected by: Mitigation bypass. The impact is: Attacker may bypass stack guard protection. The…
+- **Unknown CVE** : No summary available
+- **Unknown CVE** : No summary available
+- **Unknown CVE** : No summary available
+- **Unknown CVE** : No summary available
+- **Unknown CVE** : No summary available
+- **Unknown CVE** : No summary available
 
 ## Latest Cybersecurity News
 
