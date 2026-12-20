@@ -1,6 +1,6 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-20 04:37:22.950532+00:00 UTC
+Last Updated: 2026-12-20 11:54:20.758440+00:00 UTC
 
 ## Latest CVEs
 
@@ -8,12 +8,12 @@ Last Updated: 2026-12-20 04:37:22.950532+00:00 UTC
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
+- **Unknown CVE** : The AsyncHttpClient (AHC) library allows Java applications to easily execute HTTP requests and asynchronously process…
+- **Unknown CVE** : The AsyncHttpClient (AHC) library allows Java applications to easily execute HTTP requests and asynchronously process…
+- **Unknown CVE** : In childTextNodesAreLiteral, walking up the tree previously stopped at the nearest foreign ancestor once an HTML…
+- **Unknown CVE** : FFmpeg 7.0 before 7.1.6, 8.0 before 8.0.4, and 8.1 before 8.1.3 contains a heap-based buffer overflow in…
+- **Unknown CVE** : HTTP/2 servers could end up crashing due to inadvertently modifying its HPACK encoder concurrently. This happens…
+- **Unknown CVE** : Use after free in Prerender in Google Chrome prior to 157.0.8103.38 allowed a remote attacker to execute arbitrary code…
 
 ## Latest Cybersecurity News
 
