@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4, Request.post() does\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "PyJWT is a Python implementation of JSON Web Token standards. Prior to 2.14.0, PyJWT PyJWKClient is affected because\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to 3.14.4\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Calling the ungetwc function on a FILE stream with wide characters encoded in a character set that has overlaps between\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "The regcomp and regexec functions in the GNU C Library version 2.3 to version 2.44 may read freed memory and free the\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "PyJWT is a Python implementation of JSON Web Token standards. From 2.13.0 until 2.14.0, HMACAlgorithm.from_jwk is\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "PyJWT is a Python implementation of JSON Web Token standards. From 2.13.0 until 2.14.0, PyJWS._load in jwt/api_jws.py\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "urllib3 is a user-friendly HTTP client library for Python. Starting in version 1.0 and prior to 2.6.0, the Streaming\u2026"
     }
 ]
