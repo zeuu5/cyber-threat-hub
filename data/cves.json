@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "A flaw was found in GStreamer's gst-plugins-base MicroDVD subtitle parser. When processing a specially crafted subtitle\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "A flaw was found in GStreamer. An integer overflow vulnerability in the AV1 LEB128 variable-length integer parser\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "A stack buffer overflow flaw was found in the GStreamer H.265 codec parser library (gst-plugins-bad). When parsing a\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "A logic vulnerability was found in GStreamer's webrtcbin component. The _check_sdp_crypto() function contains an\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Gitea's shared comparison helper omits the token repository-access check used when updating pull requests. A\u2026"
     }
 ]
