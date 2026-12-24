@@ -9,31 +9,31 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "The ToASCII and ToUnicode functions incorrectly accept Punycode-encoded labels that decode to an ASCII-only label. For\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "go-openapi swag provides utility packages used by go-openapi projects. Prior to 0.27.1, yamlutils.YAMLToJSON repeatedly\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Parsing arbitrary HTML which is then rendered using Render can result in an unexpected HTML tree. This can be leveraged\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Pathological inputs could cause DoS through consumePhrase when parsing an email address according to RFC 5322."
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "When an SSH server authentication callback returned PartialSuccessError with non-nil Permissions, those permissions\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "An authenticated SSH client that repeatedly opened channels which were rejected by the server caused unbounded memory\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "If a trusted template author were to write a <script> tag containing an empty 'type' attribute or a 'type' attribute\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
