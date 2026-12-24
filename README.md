@@ -1,19 +1,19 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-23 22:45:34.454915+00:00 UTC
+Last Updated: 2026-12-24 05:44:10.155797+00:00 UTC
 
 ## Latest CVEs
 
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
+- **Unknown CVE** : Converting crafted SHIFT_JISX0213 input to UCS-4 or the internal wide character encoding, for example with iconv, in…
+- **Unknown CVE** : Pillow before 13.1.0 contains an integer overflow in the ImageMath integer divide and modulo operators (DIV_I and MOD_I…
+- **Unknown CVE** : HTTP/2 servers could end up crashing due to inadvertently modifying its HPACK encoder concurrently. This happens…
+- **Unknown CVE** : Istio is an open source platform for providing a uniform way to integrate microservices, manage traffic flow across…
+- **Unknown CVE** : A vulnerability classified as critical has been found in PyTorch 2.6.0. This affects the function torch.jit.script. The…
+- **Unknown CVE** : A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by…
+- **Unknown CVE** : libarchive is a C library that can read and write streaming archives in a variety of formats. A problem exists in…
+- **Unknown CVE** : A flaw was found in glib2. A time-of-check to time-of-use (TOCTOU) race condition exists in temporary file creation…
 
 ## Latest Cybersecurity News
 
