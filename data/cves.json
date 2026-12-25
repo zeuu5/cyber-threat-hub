@@ -9,31 +9,31 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Incorrect authorization in Downloads in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to obtain\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Docutils through 0.23.2 contains a TeX injection vulnerability in LaTeXTranslator.visit_reference() that allows\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Go JOSE provides an implementation of the Javascript Object Signing and Encryption set of standards in Go, including\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "Go JOSE provides an implementation of the Javascript Object Signing and Encryption set of standards in Go, including\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "A flaw has been found in libsndfile up to 1.2.2. This affects the function caf_write_header of the file src/caf.c of\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "A vulnerability has been found in libsndfile up to 1.2.2. This vulnerability affects the function aiff_rewrite_header\u2026"
     },
     {
         "id": "Unknown CVE",
