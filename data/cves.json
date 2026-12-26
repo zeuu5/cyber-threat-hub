@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "The Dial and LookupPort functions panic on Windows when provided with an input containing a NUL (0)."
+        "summary": "Previously, pathological inputs could close an unescaped '/' early, allowing for attack-controlled data to inject\u2026"
     },
     {
         "id": "Unknown CVE",
-        "summary": "A heap out-of-bounds write vulnerability was found in QEMU's virtio-net RSC (Receive Segment Coalescing)\u2026"
+        "summary": "- gst-libav1.0 1.28.4-1"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Gitea's Maven upload handler reads checksum uploads entirely into memory and returns before enforcing package-size\u2026"
+        "summary": "- grub2 <unfixed> (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157160)"
     },
     {
         "id": "Unknown CVE",
-        "summary": "filelock is a platform-independent file lock for Python. From 4.1.0 until 4.2.1, SoftFileLock can restore a stale\u2026"
+        "summary": "- grub2 <unfixed> (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157159)"
     },
     {
         "id": "Unknown CVE",
-        "summary": "When NGINX Plus or NGINX Open Source are configured to use the HTTP/3 QUIC\u00a0module, an attacker may be able to spoof\u2026"
+        "summary": "- grub2 <unfixed> (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157618)"
     },
     {
         "id": "Unknown CVE",
-        "summary": "## Executive summary"
+        "summary": "- qemu 1:11.1.4+ds-1"
     },
     {
         "id": "Unknown CVE",
-        "summary": "FFmpeg through 9.1 contains a heap buffer overflow vulnerability in init_segment() in libavfilter/af_afir.c that\u2026"
+        "summary": "- grub2 <unfixed> (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157158)"
     },
     {
         "id": "Unknown CVE",
-        "summary": "sqlparse is a non-validating SQL parser module for Python. Prior to 0.6.0, SQL_REGEX in sqlparse/keywords.py and the\u2026"
+        "summary": "Handshake messages, such as KeyUpdate, are always considered as state-advancing, regardless of whether a handshake has\u2026"
     }
 ]
