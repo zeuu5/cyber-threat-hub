@@ -1,27 +1,27 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-25 22:40:43.448191+00:00 UTC
+Last Updated: 2026-12-26 05:29:40.546078+00:00 UTC
 
 ## Latest CVEs
 
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : grpc-gateway v2.28.0 is vulnerable to Incorrect Access Control. The application processes the X-HTTP-Method-Override…
-- **Unknown CVE** : Due to a doxxing and harassment incident, the bincode team has taken the decision to cease development permanently.
-- **Unknown CVE** : `DCtx::try_clone` (`experimental` feature, deprecated) is a plain copy of the
-- **Unknown CVE** : The one-shot `DCtx` and `CCtx` methods assumed the C library resets the
-- **Unknown CVE** : jsonwebtoken is a JWT lib in rust. Prior to version 10.3.0, there is a Type Confusion vulnerability in jsonwebtoken…
-- **Unknown CVE** : `CCtx::init_using_cdict` and `DCtx::init_using_ddict` (`experimental`
-- **Unknown CVE** : The [upstream repository] was archived on October 1, 2026, after the
-- **Unknown CVE** : RustCrypto/RSA is a portable RSA implementation in pure Rust. Due to a non-constant-time implementation, information…
+- **Unknown CVE** : The Dial and LookupPort functions panic on Windows when provided with an input containing a NUL (0).
+- **Unknown CVE** : A heap out-of-bounds write vulnerability was found in QEMU's virtio-net RSC (Receive Segment Coalescing)…
+- **Unknown CVE** : Gitea's Maven upload handler reads checksum uploads entirely into memory and returns before enforcing package-size…
+- **Unknown CVE** : filelock is a platform-independent file lock for Python. From 4.1.0 until 4.2.1, SoftFileLock can restore a stale…
+- **Unknown CVE** : When NGINX Plus or NGINX Open Source are configured to use the HTTP/3 QUIC module, an attacker may be able to spoof…
+- **Unknown CVE** : ## Executive summary
+- **Unknown CVE** : FFmpeg through 9.1 contains a heap buffer overflow vulnerability in init_segment() in libavfilter/af_afir.c that…
+- **Unknown CVE** : sqlparse is a non-validating SQL parser module for Python. Prior to 0.6.0, SQL_REGEX in sqlparse/keywords.py and the…
 
 ## Latest Cybersecurity News
 
+- [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 - [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
 - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 - [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
 - [ Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
-- [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
 
 ---
 
