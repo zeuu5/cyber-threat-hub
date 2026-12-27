@@ -1,19 +1,19 @@
 # Cyber Threat Hub
 
-Last Updated: 2026-12-27 05:18:21.849793+00:00 UTC
+Last Updated: 2026-12-27 12:57:35.400172+00:00 UTC
 
 ## Latest CVEs
 
 - **Unknown CVE** : No summary available
 - **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
-- **Unknown CVE** : No summary available
+- **Unknown CVE** : When a server is configured to support unencrypted HTTP/2, it reads a few bytes from each new connection to see if they…
+- **Unknown CVE** : Parsing an invalid SVCB or HTTPS RR can panic when the size of a parameter value overflows the message buffer.
+- **Unknown CVE** : The source-address critical option in the Permissions returned by an authentication callback was only enforced for the…
+- **Unknown CVE** : Hono is a Web application framework that provides support for any JavaScript runtime. From 4.5.1 until 4.13.16…
+- **Unknown CVE** : Hono is a Web application framework that provides support for any JavaScript runtime. Prior to 4.13.16, mount() and…
+- **Unknown CVE** : domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to…
+- **Unknown CVE** : domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnerability in findOne(), existsOne() and…
+- **Unknown CVE** : domutils 1.5.0 before 4.1.0 contains a denial of service vulnerability in compareDocumentPosition() that takes…
 
 ## Latest Cybersecurity News
 
