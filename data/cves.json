@@ -9,7 +9,7 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "No summary available"
+        "summary": "SQLite 3.13.0 before 3.55.0 built with the session extension contains a heap buffer over-read in\u2026"
     },
     {
         "id": "Unknown CVE",
