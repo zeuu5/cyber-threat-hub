@@ -37,6 +37,6 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to\u2026"
+        "summary": "No summary available"
     }
 ]
