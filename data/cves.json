@@ -9,34 +9,34 @@
     },
     {
         "id": "Unknown CVE",
-        "summary": "Wasmtime before 36.0.18, 37.0.0 before 48.0.6, and 49.0.0 before 49.0.3 caps component-model resource handle tables\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "A flaw was found in Wasmtime's Cranelift code generator component. An attacker could exploit an overflow vulnerability\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "JSON::PP versions from 4.07 before 4.19 for Perl allow quadratic CPU use on non-ASCII text in decode and incr_parse."
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process."
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "JSON::PP versions from 3.99_01 before 4.19 for Perl allow JSON injection via unencoded FREEZE return values under\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "JSON::PP versions from 4.08 before 4.19 for Perl drop the digit 0 written as \\u0030 from strings and object keys in\u2026"
+        "summary": "No summary available"
     },
     {
         "id": "Unknown CVE",
-        "summary": "JSON::PP versions from 3.99_01 before 4.19 for Perl let input chunking change the decoded value of top-level numbers in\u2026"
+        "summary": "No summary available"
     }
 ]
